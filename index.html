@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerifyMe</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<body style="background-color: rgb(232, 254, 244) ;">
+    
+    <header>
+        <h1 id="heading" class="text-success">Verify Me</h1>
+        <p id="caption">Open your account -- it takes about 3 minutes.</p>
+    </header>
+
+   <div class="container mt-5 bg-white rounded-5">
+
+     
+    <div class="row text-center mb-2">
+      <div class="col fw-bold text-success">
+          1. Identity
+      </div>
+      <div class="col fw-bold text-secondary">
+          2. Address and Income
+      </div>
+      <div class="col fw-bold text-secondary">
+          3. Documents
+      </div>
+    </div>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-success" style="width: 30%;"></div>
+    </div>
+  <form>
+    <div class="mb-3">
+      <input type="text" class="form-control form-control-custom" placeholder="Full legal name">
+    </div>
+    <div class="mb-3">
+      <input type="email" class="form-control form-control-custom" placeholder="Email address">
+    </div>
+    <div class="mb-3">
+      <label class="field-label">Mobile number</label>
+      <div class="input-group">
+        <p class="input-group-text-custom ">+91</p>
+        <input type="tel" class="form-control form-control-custom" placeholder="10-digit mobile">
+      </div>
+    </div>
+    <div class="mb-4">
+      <label class="field-label">PAN</label>
+      <div class="input-group">
+        <p class="pan-icon-wrap">🪪</p>
+        <input type="text" class="form-control form-control-custom" placeholder="ABCDE1234F">
+      </div>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <button type="button" class="btn btn-outline-dark">Back</button>
+      <button type="submit" class="btn btn-outline-success">Continue</button>
+    </div>
+  </form>
+</div>
+  <p class="text-center text-secondary mt-2">🔒Bank-Grade encryption - Your data is never sold.</p>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+#heading{text-align: center;}
+
+#caption{text-align: center; 
+color: rgb(104, 104, 104);}
+
+header{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 100;}
+
+body{
+    padding: 20px;
+}
+
+.container{padding: 50px;}
